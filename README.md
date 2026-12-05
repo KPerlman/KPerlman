@@ -15,7 +15,7 @@ University of Cambridge
 ## Currently
 
 - Pursuing an MPhil in Electrical & Electronic Engineering at the University of Cambridge
-- Exploring the intersection of robotics and quantum mechanics
+- Exploring the intersection of photonics and quantum mechanics
 - Building Intersum, a platform for discovering what's happening on campus
 
 
